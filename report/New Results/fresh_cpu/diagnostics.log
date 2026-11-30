@@ -1,0 +1,411 @@
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 77166 2005 1266 841 662 182 38 5 3
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchnfast] n=82168 m=504230 m0=453807 Delta=2552
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 naive] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[soc-Slashdot0902 g1] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 g1] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 81940 220 8
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 77166 2005 1266 841 662 182 38 5 3
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 static] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 g1fast] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 82168
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchnfast] n=82168 m=504230 m0=453807 Delta=2552
+  one-level mode: no
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 77192 1977 1269 836 669 179 38 5 3
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 77192 1977 1269 836 669 179 38 5 3
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 81943 217 8
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 naive] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 g1fast] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchnfast] n=82168 m=504230 m0=453807 Delta=2552
+  one-level mode: no
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 static] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 g1] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchnfast] n=82168 m=504230 m0=453807 Delta=2552
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 82168
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[soc-Slashdot0902 g1] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchnfast] n=82168 m=504230 m0=453807 Delta=2552
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 81937 223 8
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 77176 2010 1255 833 663 185 38 5 3
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchnfast] n=82168 m=504230 m0=453807 Delta=2552
+  one-level mode: no
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 77176 2010 1255 833 663 185 38 5 3
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 static] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 g1] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 bchn] n=82168 m=504230 m0=453807 Delta=2552
+  level histogram: 82168
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 naive] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[soc-Slashdot0902 g1fast] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/soc-Slashdot0902_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[soc-Slashdot0902 g1] n=82168 m=504230 m0=453807 Delta=2552
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 90617 4701 3492 2720 2215 1545 610 37 0 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchnfast] n=105938 m=2316948 m0=2085254 Delta=5425
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges naive] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[flickrEdges g1] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges g1] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 103745 2155 37 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 90617 4701 3492 2720 2215 1545 610 37 0 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges static] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges g1fast] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 105938
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchnfast] n=105938 m=2316948 m0=2085254 Delta=5425
+  one-level mode: no
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 90639 4647 3528 2709 2237 1525 614 38 0 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 90639 4647 3528 2709 2237 1525 614 38 0 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 103760 2139 38 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges naive] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges g1fast] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchnfast] n=105938 m=2316948 m0=2085254 Delta=5425
+  one-level mode: no
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges static] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges g1] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchnfast] n=105938 m=2316948 m0=2085254 Delta=5425
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 105938
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[flickrEdges g1] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchnfast] n=105938 m=2316948 m0=2085254 Delta=5425
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 103756 2144 37 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 90615 4678 3495 2751 2217 1529 615 37 0 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchnfast] n=105938 m=2316948 m0=2085254 Delta=5425
+  one-level mode: no
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 90615 4678 3495 2751 2217 1529 615 37 0 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges static] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges g1] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[flickrEdges bchn] n=105938 m=2316948 m0=2085254 Delta=5425
+  level histogram: 105938
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges naive] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[flickrEdges g1fast] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/flickrEdges_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[flickrEdges g1] n=105938 m=2316948 m0=2085254 Delta=5425
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchnfast] n=1965206 m=2766607 m0=2489947 Delta=12
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA naive] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[roadNet-CA g1] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA g1] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA static] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA g1fast] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchnfast] n=1965206 m=2766607 m0=2489947 Delta=12
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA naive] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA g1fast] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchnfast] n=1965206 m=2766607 m0=2489947 Delta=12
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA static] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA g1] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchnfast] n=1965206 m=2766607 m0=2489947 Delta=12
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '2', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[roadNet-CA g1] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchnfast] n=1965206 m=2766607 m0=2489947 Delta=12
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchnfast] n=1965206 m=2766607 m0=2489947 Delta=12
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA static] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA g1] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA bchn] n=1965206 m=2766607 m0=2489947 Delta=12
+  level histogram: 1965206
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA naive] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[roadNet-CA g1fast] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '3', '--graph', '../data/roadNet-CA_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[roadNet-CA g1] n=1965206 m=2766607 m0=2489947 Delta=12
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[cit-Patents bchn] n=3774768 m=16518947 m0=14867053 Delta=793
+  level histogram: 3547841 176484 42063 7232 1028 93 27
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[cit-Patents bchnfast] n=3774768 m=16518947 m0=14867053 Delta=793
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[cit-Patents naive] n=3774768 m=16518947 m0=14867053 Delta=793
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[cit-Patents g1] n=3774768 m=16518947 m0=14867053 Delta=793
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[cit-Patents g1] n=3774768 m=16518947 m0=14867053 Delta=793
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[cit-Patents bchn] n=3774768 m=16518947 m0=14867053 Delta=793
+  level histogram: 3774648 120
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'zero', '--check', '2', '--header']
+[cit-Patents bchn] n=3774768 m=16518947 m0=14867053 Delta=793
+  level histogram: 3547841 176484 42063 7232 1028 93 27
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'static', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[cit-Patents static] n=3774768 m=16518947 m0=14867053 Delta=793
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'g1fast', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[cit-Patents g1fast] n=3774768 m=16518947 m0=14867053 Delta=793
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'bchn', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[cit-Patents bchn] n=3774768 m=16518947 m0=14867053 Delta=793
+  level histogram: 3774768
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/cit-Patents_adj.tsv', '--algo', 'bchnfast', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[cit-Patents bchnfast] n=3774768 m=16518947 m0=14867053 Delta=793
+  one-level mode: no
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/graph500-scale21-ef16_adj.tsv', '--algo', 'bchn', '--beta', '2', '--init', 'random', '--check', '2', '--header']
+[graph500-scale21-ef16 bchn] n=1243072 m=31731650 m0=28558485 Delta=107400
+  level histogram: 1147523 18855 30626 18172 6930 13419 187 5798 0 1330 210 0 21 1
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/graph500-scale21-ef16_adj.tsv', '--algo', 'bchnfast', '--beta', '25', '--init', 'random', '--check', '2', '--header']
+[graph500-scale21-ef16 bchnfast] n=1243072 m=31731650 m0=28558485 Delta=107400
+  one-level mode: yes
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/graph500-scale21-ef16_adj.tsv', '--algo', 'naive', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[graph500-scale21-ef16 naive] n=1243072 m=31731650 m0=28558485 Delta=107400
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/graph500-scale21-ef16_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'zero', '--check', '2', '--header']
+[graph500-scale21-ef16 g1] n=1243072 m=31731650 m0=28558485 Delta=107400
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/graph500-scale21-ef16_adj.tsv', '--algo', 'g1', '--beta', '0', '--init', 'random', '--check', '2', '--header']
+[graph500-scale21-ef16 g1] n=1243072 m=31731650 m0=28558485 Delta=107400
+
+['results\\fresh_cpu\\bin\\bench.exe', '--pin', '2', '--seed', '1', '--graph', 'results/fresh_cpu/graph500-scale21-ef16_adj.tsv', '--algo', 'bchn', '--beta', '4', '--init', 'random', '--check', '2', '--header']
+[graph500-scale21-ef16 bchn] n=1243072 m=31731650 m0=28558485 Delta=107400
+  level histogram: 1222106 13606 5798 1540 21 1
+
