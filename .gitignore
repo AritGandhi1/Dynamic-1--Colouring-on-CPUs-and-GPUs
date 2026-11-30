@@ -1,0 +1,11 @@
+*.exe
+*.orig
+*.bak
+__pycache__/
+/output/
+/outputs/
+/results/*
+!/results/bench.csv
+!/results/summary.md
+!/results/gpu_bench.csv
+!/results/gpu_name.txt

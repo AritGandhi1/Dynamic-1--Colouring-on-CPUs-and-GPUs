@@ -1,0 +1,2 @@
+Tesla T4
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
