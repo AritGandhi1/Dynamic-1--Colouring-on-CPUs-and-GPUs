@@ -1,9 +1,0 @@
-[1] FastMap vs std::map
-[2] G1Fast, every update checked
-[3] G1Fast with Refresh forced 10^4x more often
-[4] BCHNFast, beta in {2,3,4,25}, every update checked (invariants included)
-[5] equivalence with the original code (same seed, same choices)
-[6] churn (delete all, insert all) and rmat(14, 120000)
-
-coverage: FastMap rebuilds=27 | G1Fast evictions=36 refreshes=740750 | BCHNFast up=1209 down=453 one-level runs=36
-202 passed, 0 failed

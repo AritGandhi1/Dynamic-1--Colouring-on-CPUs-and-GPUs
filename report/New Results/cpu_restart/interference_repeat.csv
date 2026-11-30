@@ -1,7 +1,0 @@
-run_seed,build,graph,algo,init,beta,n,m,m0,Delta,levels,load_s,load_us_per_edge,load_recolours_per_edge,updates,upd_us,recolours_per_upd,a_per_upd,b_per_upd,c_per_upd,fallbacks,colours_after_load,colours_after_updates,peak_mb,check,static_csr_s,static_greedy_s,static_colours,setup_ms,n_ins,ins_us,n_del,del_us
-3,bench,soc-Slashdot0902,g1fast,random,0,82168,504230,453807,2552,13,0.120,0.264,0.0004,200000,0.256,0.0001,0.0000,0.0000,0.000,0,2553,2553,67,full_ok,,,,7.576,100000,0.2899,100000,0.2222
-3,bench,soc-Slashdot0902,g1,random,0,82168,504230,453807,2552,13,0.147,0.323,0.0004,200000,0.515,0.0001,0.0000,0.0000,0.000,0,2553,2553,66,full_ok,,,,8.082,100000,0.3677,100000,0.6618
-1,bench,soc-Slashdot0902,bchnfast,random,2,82168,504230,453807,2552,9,0.358,0.789,0.0004,200000,0.863,0.0001,0.0024,0.0000,0.121,0,2553,2553,84,full_ok,,,,9.472,100000,0.9136,100000,0.8125
-1,bench,soc-Slashdot0902,bchn,random,2,82168,504230,453807,2552,9,0.357,0.787,0.0004,200000,0.969,0.0001,0.0024,0.0000,0.121,0,2553,2553,84,full_ok,,,,8.622,100000,0.8588,100000,1.0797
-2,bench,roadNet-CA,bchnfast,random,25,1965206,2766607,2489947,12,1,1.158,0.465,0.0772,200000,0.366,0.0323,0.0000,0.0000,0.000,0,13,13,686,full_ok,,,,65.984,100000,0.4915,100000,0.2413
-2,bench,roadNet-CA,bchn,random,25,1965206,2766607,2489947,12,1,2.023,0.812,0.0772,200000,1.070,0.0323,0.0000,0.0000,0.000,0,13,13,590,full_ok,,,,51.853,100000,0.9602,100000,1.1794
